@@ -278,3 +278,4 @@ MIT - Based on Vercel's Next.js Commerce (MIT)
 
 Built with ❤️ using Next.js, React, and Tailwind CSS
 
+
